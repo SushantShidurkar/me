@@ -1,0 +1,16 @@
+# Resume Placeholder
+
+To add your resume:
+
+1. Export your resume as a PDF file named `resume.pdf`
+2. Place it in the `public` folder
+3. The download link in the portfolio will automatically work
+
+Alternatively, you can update the resume path in `src/constants.js`:
+
+```javascript
+export const personalInfo = {
+  ...
+  resume: '/path-to-your-resume.pdf',
+}
+```
